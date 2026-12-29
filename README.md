@@ -24,6 +24,9 @@ I'm a final-year Electronics & Computer Engineering student at **PICT, Pune** (C
 
 ### 🚧 Featured Projects
 
+**🤖 CourseMate AI** — `Python` `React` `LangChain` `Google Gemini` `PostgreSQL`
+A RAG-powered study assistant for PDF-based Q&A, AI summaries, and flashcards — using vector embeddings, cosine similarity, and LangChain document chunking for accurate semantic retrieval.
+
 **🛡️ DeepShield** — `PyTorch` `FastAPI` `React.js` `LLaMA 3.3` `MTCNN` `ViT`
 A deepfake detection system processing image, video, and audio inputs — combining MTCNN, Vision Transformers, and SigLIP for multimedia manipulation detection, with LLaMA 3.3 (via Groq API) generating explainable AI reports.
 
@@ -32,10 +35,6 @@ A full-stack stock trading platform with live market tracking and portfolio mana
 
 **📊 DataMart** — `Python` `Flask` `React.js` `PostgreSQL` `Pandas` `Scikit-learn` `Groq API`
 An AI-powered Business Intelligence platform with ETL pipelines, OLTP/OLAP processing, and a Snowflake-schema data warehouse. Interactive dashboards for customer segmentation, sales forecasting, and market-basket analysis, plus Groq-LLM-generated business insights.
-
-**🤖 CourseMate AI** — `Python` `React` `LangChain` `Google Gemini` `PostgreSQL`
-A RAG-powered study assistant for PDF-based Q&A, AI summaries, and flashcards — using vector embeddings, cosine similarity, and LangChain document chunking for accurate semantic retrieval.
-
 ---
 
 ### 🛠️ Tech Stack
