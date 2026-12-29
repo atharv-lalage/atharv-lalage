@@ -35,6 +35,7 @@ A full-stack stock trading platform with live market tracking and portfolio mana
 
 **📊 DataMart** — `Python` `Flask` `React.js` `PostgreSQL` `Pandas` `Scikit-learn` `Groq API`
 An AI-powered Business Intelligence platform with ETL pipelines, OLTP/OLAP processing, and a Snowflake-schema data warehouse. Interactive dashboards for customer segmentation, sales forecasting, and market-basket analysis, plus Groq-LLM-generated business insights.
+
 ---
 
 ### 🛠️ Tech Stack
